@@ -1,0 +1,25 @@
+{
+  "name": "leaflet-wrapfit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Find a compact longitude interval and matching Leaflet layers for points and entire routes at the antimeridian.",
+  "exports": {
+    ".": {
+      "types": "./wrapfit.d.mts",
+      "import": "./wrapfit.mjs"
+    }
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test wrapfit.test.mjs",
+    "build": "node build-demo.mjs",
+    "types": "tsc --noEmit --strict --module nodenext --target es2022 example.mts",
+    "browser": "node --test leaflet.test.cjs"
+  },
+  "devDependencies": {
+    "@types/leaflet": "1.9.23",
+    "leaflet": "1.9.4",
+    "typescript": "5.9.3"
+  }
+}
