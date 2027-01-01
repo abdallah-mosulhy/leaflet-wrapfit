@@ -1,6 +1,10 @@
-# Leaflet Wrapfit
+# Leaflet Wrapfit · Leaflet bounds across the antimeridian
 
 **Fit markers and entire routes across the antimeridian.** Two points at 179°E and 179°W are only 2° apart. Using their ordinary minimum and maximum longitudes makes the map zoom out to show 358°. Moving the camera alone can leave a marker in the wrong world copy.
+
+[**Try the browser example ↗**](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#leaflet-wrapfit) · [Downloads](https://github.com/abdallah-mosulhy/leaflet-wrapfit/releases/latest) · No sign-in
+
+[![179° E to 179° W → Wrap longitudes → 2° span](walkthrough.gif)](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#leaflet-wrapfit)
 
 Wrapfit returns **both** the bounds and the matching Leaflet coordinates. It keeps each route continuous, then places all routes and markers in the narrowest shared longitude window.
 
@@ -96,3 +100,8 @@ npm run browser
 The browser checks cover both maps, narrow screens and 100 generated frames projected by Leaflet. Set `LEAFLET_BROWSER=chrome` to use Chrome or `LEAFLET_PREVIEW=1` to refresh the screenshot.
 
 [Leaflet bounds guidance](https://leafletjs.com/reference.html#latlngbounds) · [Marker placement discussion](https://github.com/Leaflet/Leaflet/issues/1945) · [MIT](LICENSE)
+
+## Related tools
+
+- [Overflow Witness](https://github.com/abdallah-mosulhy/overflow-witness) — Find the source of horizontal scrolling in a live layout.
+- [Screenshot Lanes](https://github.com/abdallah-mosulhy/screenshot-lanes) — Find the tiny visual change hidden by a large layout shift.
